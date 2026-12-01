@@ -1,5 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <style name="Theme.ColetaSolidaria" parent="android:Theme.Material.Light.NoActionBar" />
+    <!--
+          Tema BASE do app — usado depois que a splash desaparece.
+          Todo o visual é feito em Compose (ColetaSolidariaTheme).
+      -->
+    <style name="Theme.ColetaSolidaria" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+
+    <!--
+       Tema da SplashScreen API (androidx.core:core-splashscreen).
+       - windowSplashScreenBackground: cor de fundo da splash
+       - windowSplashScreenAnimatedIcon: ícone centralizado
+       - postSplashScreenTheme: tema aplicado APÓS a splash desaparecer
+   -->
+    <style name="Theme.ColetaSolidaria.SplashScreen" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_coletasolidaria_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.ColetaSolidaria</item>
+    </style>
+
 </resources>

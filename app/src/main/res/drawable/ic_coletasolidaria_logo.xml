@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo Coleta Solidária: setas de reciclagem verdes sobre círculo branco -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,0a16,16 0,1 1,0 32a16,16 0,1 1,0 -32z" />
+    <group
+        android:scaleX="0.8"
+        android:scaleY="0.8"
+        android:translateX="6.4"
+        android:translateY="6.4">
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#18794E"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M7,19H4.815a1.83,1.83 0,0 1,-1.57 -0.881a1.785,1.785 0,0 1,-0.004 -1.784L7.196,9.5" />
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#18794E"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M11,19h8.203a1.83,1.83 0,0 0,1.556 -0.89a1.784,1.784 0,0 0,0 -1.775l-1.226,-2.12" />
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#18794E"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M14,16l-3,3l3,3" />
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#18794E"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M8.293,13.596L7.196,9.5L3.1,10.598" />
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#18794E"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M9.344,5.811l1.093,-1.892A1.83,1.83 0,0 1,11.985 3a1.784,1.784 0,0 1,1.546 0.888l3.943,6.843" />
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#18794E"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M13.378,9.633l4.096,1.098l1.097,-4.096" />
+    </group>
+</vector>

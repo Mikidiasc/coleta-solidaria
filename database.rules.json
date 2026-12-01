@@ -1,0 +1,18 @@
+{
+  "rules": {
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid",
+        ".validate": "newData.hasChildren(['uid', 'name', 'email', 'type']) && (newData.child('type').val() === 'RESIDENT' || newData.child('type').val() === 'COLLECTOR')"
+      }
+    },
+    "pickups": {
+      ".read": "auth != null",
+      ".indexOn": ["residentId", "collectorId", "status"],
+      "$pickupId": {
+        ".write": "auth != null && newData.exists() && ((!data.exists() && newData.child('residentId').val() === auth.uid && newData.child('status').val() === 'PENDING' && root.child('users').child(auth.uid).child('type').val() === 'RESIDENT') || (data.child('residentId').val() === auth.uid && newData.child('residentId').val() === auth.uid && data.child('status').val() === 'PENDING' && newData.child('status').val() === 'CANCELLED') || (root.child('users').child(auth.uid).child('type').val() === 'COLLECTOR' && newData.child('residentId').val() === data.child('residentId').val() && data.child('status').val() === 'PENDING' && newData.child('status').val() === 'ACCEPTED' && newData.child('collectorId').val() === auth.uid) || (data.child('collectorId').val() === auth.uid && newData.child('collectorId').val() === auth.uid && newData.child('residentId').val() === data.child('residentId').val() && data.child('status').val() === 'ACCEPTED' && newData.child('status').val() === 'COMPLETED'))"
+      }
+    }
+  }
+}
